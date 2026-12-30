@@ -28,7 +28,7 @@ permalink: /
   <div class="stat"><strong>184</strong><span>catalogued primitives &amp; features</span></div>
   <div class="stat"><strong>12</strong><span>domain areas from bits to 3D, video &amp; radio</span></div>
   <div class="stat"><strong>20+</strong><span>runnable examples in each reference implementation</span></div>
-  <div class="stat"><strong>2 → N</strong><span>reference implementations; your language next</span></div>
+  <div class="stat"><strong>3 → N</strong><span>reference implementations; your language next</span></div>
 </section>
 
 <section class="section">
