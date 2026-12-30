@@ -9,8 +9,9 @@ permalink: /develop.html
 # Developing a Data Compression Primitives Implementation
 
 This guide is language-agnostic. It describes the architecture, contracts and engineering
-process expected of any DCP implementation, using the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) as
-the proof of the model. The primitive checklist lives in [Primitive Catalogue](IMPLEMENTATIONS.md).
+process expected of any DCP implementation, using the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) and
+[Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust) as proofs of the model.
+The primitive checklist lives in [Primitive Catalogue](IMPLEMENTATIONS.md).
 
 ## 1. Scope and Principles
 
@@ -306,9 +307,9 @@ LANGUAGES.md                   language entry and repository link
 ```
 
 Keep the main library free of example/test dependencies. Keep examples compiled and tested
-in the normal test/build gate. Document any platform/toolchain requirements (for the Java Implementation:
-Java 8 bytecode target, newer JDKs used for build tooling, toolchains for compatibility
-testing).
+in the normal test/build gate. Document any platform/toolchain requirements (for example, the Java
+Implementation targets Java 8 bytecode with newer JDKs for build tooling; the Rust
+Implementation declares a Rust 1.70 MSRV).
 
 ## 11. Iterative Process and Definition of Done
 
@@ -373,3 +374,5 @@ When adding or completing a primitive in one language, check the others:
 - [Managing Gigabytes](https://www.amazon.com/Managing-Gigabytes-Compressing-Multimedia-Information/dp/1558605703)
 - [Data Compression Explained](http://mattmahoney.net/dc/dce.html)
 - [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java)
+- [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust)
+- [Rust API documentation](https://docs.rs/dcp-rust)

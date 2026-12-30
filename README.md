@@ -25,8 +25,9 @@ its validation rules and its tests.
 
 ## What a Full Implementation Covers
 
-A complete language implementation should cover the same primitive surface as the Java
-reference implementation, the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java):
+A complete language implementation should cover the same primitive surface as the Java and
+Rust reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) and the
+[Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust):
 
 - **Bit I/O and streaming** - bit-oriented input/output streams, byte-array and channel
   backends, metrics, buffering markers, seekable chunks and framed helpers.
@@ -105,10 +106,14 @@ definition of done for new primitives.
 - [Languages](LANGUAGES.md) lists language implementations and links to their
   repositories.
 - [Primitive Catalogue](IMPLEMENTATIONS.md) is the master primitive checklist with links to
-  and status of the Java reference implementation.
-- [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) is the reference
+  and status of the Java and Rust reference implementations.
+- [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) is the JVM reference
   implementation and includes runnable examples, public fixtures, Javadoc and a generated
   documentation site.
+- [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust) is the Rust parity
+  implementation, published as the [`dcp-rust` crate](https://crates.io/crates/dcp-rust)
+  (library name `dcp`, MIT license), with runnable examples, public fixtures and
+  [Rust API documentation](https://docs.rs/dcp-rust).
 - The organization website is [Data Compression Primitives website](https://datacompressionprimitives.github.io/).
 
 ## Adding an Implementation

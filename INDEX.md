@@ -19,14 +19,15 @@ permalink: /
     <a class="button secondary" href="{{ '/readme.html' | relative_url }}#what-a-full-implementation-covers">Choose a primitive</a>
     <a class="button secondary" href="{{ '/develop.html' | relative_url }}">Read the engineering guide</a>
     <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-Java/">Read the Java docs</a>
+    <a class="button secondary" href="https://docs.rs/dcp-rust">Read the Rust docs</a>
   </div>
 </section>
 
 <section class="stats" aria-label="Project at a glance">
   <div class="stat"><strong>184</strong><span>catalogued primitives &amp; features</span></div>
   <div class="stat"><strong>12</strong><span>domain areas from bits to 3D, video &amp; radio</span></div>
-  <div class="stat"><strong>15+</strong><span>runnable examples in the Java reference</span></div>
-  <div class="stat"><strong>1 → N</strong><span>reference implementation; your language next</span></div>
+  <div class="stat"><strong>20+</strong><span>runnable examples in each reference implementation</span></div>
+  <div class="stat"><strong>2 → N</strong><span>reference implementations; your language next</span></div>
 </section>
 
 <section class="section">
@@ -104,14 +105,27 @@ permalink: /
 </section>
 
 <section class="section">
-  <div class="eyebrow">Reference implementation</div>
-  <h2>Try the Java reference today</h2>
+  <div class="eyebrow">Reference implementations</div>
+  <h2>Try Java or Rust today</h2>
   <div class="quickstart">
+    <h3>Java</h3>
     <p>The Java reference implementation ships the library, tools and examples with Javadoc and runnable showcases. Add it to a project and start composing:</p>
     <pre><code>implementation("org.dcp:dcp-java:3.0.0")</code></pre>
     <p style="margin-top:1rem">
       <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-Java">Explore the Java implementation</a>
       <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-Java/">Read the Java docs</a>
+    </p>
+  </div>
+  <div class="quickstart">
+    <h3>Rust</h3>
+    <p>The Rust implementation mirrors the same primitive surface and wire formats, with a workspace of runnable examples and public-fixture tests. Add the crate:</p>
+    <pre><code>[dependencies]
+dcp-rust = "0.2"</code></pre>
+    <p style="margin-top:1rem">Import paths use the library name <code>dcp</code>, for example <code>dcp::entities::codes::HuffmanCodec</code>.</p>
+    <p style="margin-top:1rem">
+      <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-Rust">Explore the Rust implementation</a>
+      <a class="button secondary" href="https://docs.rs/dcp-rust">Read the Rust docs</a>
+      <a class="button secondary" href="https://crates.io/crates/dcp-rust">Install dcp-rust</a>
     </p>
   </div>
 </section>

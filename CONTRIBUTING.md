@@ -19,7 +19,8 @@ a whole standard or a whole library to make a useful contribution.
 - **Port the DCP surface** to a new language and add it to [Languages](LANGUAGES.md).
 - **Add conformance vectors** and cross-language test cases for existing primitives.
 - **Build an example** that composes primitives end-to-end (see the existing showcases in
-  the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java)).
+  the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) and
+  [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust)).
 - **Improve the docs**: clarify a wire format, add a worked example, or document an edge
   case discovered while prototyping.
 
