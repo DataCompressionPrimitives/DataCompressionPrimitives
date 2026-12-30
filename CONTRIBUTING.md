@@ -21,8 +21,9 @@ a whole standard or a whole library to make a useful contribution.
 - **Build an example** that composes primitives end-to-end (see the existing showcases in
   the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java),
   [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust),
-  [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) and
-  [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby)).
+  [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python),
+  [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) and
+  [Go Implementation](https://github.com/DataCompressionPrimitives/dcp-go)).
 - **Improve the docs**: clarify a wire format, add a worked example, or document an edge
   case discovered while prototyping.
 

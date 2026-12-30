@@ -26,10 +26,11 @@ its validation rules and its tests.
 ## What a Full Implementation Covers
 
 A complete language implementation should cover the same primitive surface as the Java,
-Rust, Python and Ruby reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
+Rust, Python, Ruby and Go reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
 [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust), the
-[Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) and the
-[Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby):
+[Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python), the
+[Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) and the
+[Go Implementation](https://github.com/DataCompressionPrimitives/dcp-go):
 
 - **Bit I/O and streaming** - bit-oriented input/output streams, byte-array and channel
   backends, metrics, buffering markers, seekable chunks and framed helpers.
@@ -108,7 +109,7 @@ definition of done for new primitives.
 - [Languages](LANGUAGES.md) lists language implementations and links to their
   repositories.
 - [Primitive Catalogue](IMPLEMENTATIONS.md) is the master primitive checklist with links to
-  and status of the Java, Rust, Python and Ruby reference implementations.
+  and status of the Java, Rust, Python, Ruby and Go reference implementations.
 - [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) is the JVM reference
   implementation and includes runnable examples, public fixtures, Javadoc and a generated
   documentation site.
@@ -123,6 +124,9 @@ definition of done for new primitives.
 - [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) is the Ruby parity
   implementation (Ruby 3.1+, MIT), published as the [`dcp-ruby` gem](https://rubygems.org/gems/dcp-ruby)
   with require path `dcp` and module `DCP`, runnable examples and fixture-backed tests.
+- [Go Implementation](https://github.com/DataCompressionPrimitives/dcp-go) is the Go parity implementation
+  (Go 1.22+, MIT), module `github.com/DataCompressionPrimitives/dcp-go` with library package `dcp` in
+  `dcp/`, runnable examples, fixture-backed tests and [pkg.go.dev documentation](https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp).
 - The organization website is [Data Compression Primitives website](https://datacompressionprimitives.github.io/).
 
 ## Adding an Implementation
