@@ -14,4 +14,6 @@ permalink: /languages.html
 
 - [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust) ? Rust reference implementation (MIT), published as the [`dcp-rust` crate](https://crates.io/crates/dcp-rust) with library/import name `dcp`; see the [Rust API documentation](https://docs.rs/dcp-rust).
 
+- [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) ? Python reference implementation (MIT), published as the [`dcp-python` package](https://pypi.org/project/dcp-python/) with import package `dcp`; see the [Python package documentation](https://pypi.org/project/dcp-python/).
+
 As more implementations are added, they will be listed here. Please fork this repository and create a pull request to add your implementation.

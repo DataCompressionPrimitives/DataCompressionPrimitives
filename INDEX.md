@@ -20,6 +20,7 @@ permalink: /
     <a class="button secondary" href="{{ '/develop.html' | relative_url }}">Read the engineering guide</a>
     <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-Java/">Read the Java docs</a>
     <a class="button secondary" href="https://docs.rs/dcp-rust">Read the Rust docs</a>
+    <a class="button secondary" href="https://pypi.org/project/dcp-python/">Read the Python docs</a>
   </div>
 </section>
 
@@ -106,7 +107,7 @@ permalink: /
 
 <section class="section">
   <div class="eyebrow">Reference implementations</div>
-  <h2>Try Java or Rust today</h2>
+  <h2>Try Java, Rust or Python today</h2>
   <div class="quickstart">
     <h3>Java</h3>
     <p>The Java reference implementation ships the library, tools and examples with Javadoc and runnable showcases. Add it to a project and start composing:</p>
@@ -126,6 +127,17 @@ dcp-rust = "0.2"</code></pre>
       <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-Rust">Explore the Rust implementation</a>
       <a class="button secondary" href="https://docs.rs/dcp-rust">Read the Rust docs</a>
       <a class="button secondary" href="https://crates.io/crates/dcp-rust">Install dcp-rust</a>
+    </p>
+  </div>
+  <div class="quickstart">
+    <h3>Python</h3>
+    <p>The Python implementation mirrors the same primitive surface, wire formats and fixture-backed examples with an idiomatic, strictly typed API. Install it with:</p>
+    <pre><code>pip install dcp-python</code></pre>
+    <p style="margin-top:1rem">Import package <code>dcp</code>, for example <code>from dcp.entities.codes import HuffmanCodec</code>.</p>
+    <p style="margin-top:1rem">
+      <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-Python">Explore the Python implementation</a>
+      <a class="button secondary" href="https://pypi.org/project/dcp-python/">Read the Python docs</a>
+      <a class="button secondary" href="https://pypi.org/project/dcp-python/">Install dcp-python</a>
     </p>
   </div>
 </section>
