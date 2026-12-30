@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
+  <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body class="{% if page.home %}home{% else %}docs{% endif %}">
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="{{ '/' | relative_url }}" aria-label="DCP home">
+        <span class="brand-mark">DCP</span>
+        <span class="brand-text">Data Compression Primitives</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="{{ '/readme.html' | relative_url }}">Overview</a>
+        <a href="{{ '/develop.html' | relative_url }}">Guide</a>
+        <a href="{{ '/implementations.html' | relative_url }}">Catalogue</a>
+        <a href="{{ '/roadmap.html' | relative_url }}">Roadmap</a>
+        <a href="{{ '/languages.html' | relative_url }}">Languages</a>
+      </nav>
+      <a class="header-cta" href="https://github.com/DataCompressionPrimitives/DataCompressionPrimitives.github.io">Website docs on GitHub</a>
+    </div>
+  </header>
+
+  {% if page.home %}
+  <main class="home-main">
+    {{ content }}
+  </main>
+  {% else %}
+  <main class="wrap prose">
+    {{ content }}
+  </main>
+  {% endif %}
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Data Compression Primitives</strong><br>
+        Open specification, reference implementation and examples. Apache-2.0.
+      </div>
+      <div class="footer-links">
+        <a href="{{ '/contributing.html' | relative_url }}">Contribute</a>
+        <a href="{{ '/primitive_spec_template.html' | relative_url }}">Spec template</a>
+        <a href="https://github.com/DataCompressionPrimitives/DCP-Java">Java implementation</a>
+        <a href="https://datacompressionprimitives.github.io/DCP-Java/">Read the Java docs</a>
+      </div>
+    </div>
+  </footer>
+  <script src="{{ '/assets/site.js' | relative_url }}" defer></script>
+</body>
+</html>

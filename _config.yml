@@ -1,0 +1,13 @@
+title: Data Compression Primitives
+tagline: Composable building blocks for modern data compression
+description: Language-agnostic primitives, reference implementations and examples for modern data compression systems.
+url: https://datacompressionprimitives.github.io
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
