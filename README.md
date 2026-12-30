@@ -26,9 +26,10 @@ its validation rules and its tests.
 ## What a Full Implementation Covers
 
 A complete language implementation should cover the same primitive surface as the Java,
-Rust and Python reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
-[Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust) and the
-[Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python):
+Rust, Python and Ruby reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
+[Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust), the
+[Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) and the
+[Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby):
 
 - **Bit I/O and streaming** - bit-oriented input/output streams, byte-array and channel
   backends, metrics, buffering markers, seekable chunks and framed helpers.
@@ -107,7 +108,7 @@ definition of done for new primitives.
 - [Languages](LANGUAGES.md) lists language implementations and links to their
   repositories.
 - [Primitive Catalogue](IMPLEMENTATIONS.md) is the master primitive checklist with links to
-  and status of the Java, Rust and Python reference implementations.
+  and status of the Java, Rust, Python and Ruby reference implementations.
 - [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) is the JVM reference
   implementation and includes runnable examples, public fixtures, Javadoc and a generated
   documentation site.
@@ -119,6 +120,9 @@ definition of done for new primitives.
   implementation, published as the [`dcp-python` package](https://pypi.org/project/dcp-python/)
   (import package `dcp`, MIT license), with runnable examples, public fixtures and a
   full test suite.
+- [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) is the Ruby parity
+  implementation (Ruby 3.1+, MIT), published as the [`dcp-ruby` gem](https://rubygems.org/gems/dcp-ruby)
+  with require path `dcp` and module `DCP`, runnable examples and fixture-backed tests.
 - The organization website is [Data Compression Primitives website](https://datacompressionprimitives.github.io/).
 
 ## Adding an Implementation

@@ -16,4 +16,6 @@ permalink: /languages.html
 
 - [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) ? Python reference implementation (MIT), published as the [`dcp-python` package](https://pypi.org/project/dcp-python/) with import package `dcp`; see the [Python package documentation](https://pypi.org/project/dcp-python/).
 
+- [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) ? Ruby reference implementation (MIT, Ruby 3.1+), published as the [`dcp-ruby` gem](https://rubygems.org/gems/dcp-ruby) with require path `dcp` and module `DCP`; see the [Ruby gem documentation](https://rubygems.org/gems/dcp-ruby).
+
 As more implementations are added, they will be listed here. Please fork this repository and create a pull request to add your implementation.

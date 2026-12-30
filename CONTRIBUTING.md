@@ -20,8 +20,9 @@ a whole standard or a whole library to make a useful contribution.
 - **Add conformance vectors** and cross-language test cases for existing primitives.
 - **Build an example** that composes primitives end-to-end (see the existing showcases in
   the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java),
-  [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust) and
-  [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python)).
+  [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust),
+  [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) and
+  [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby)).
 - **Improve the docs**: clarify a wire format, add a worked example, or document an edge
   case discovered while prototyping.
 
