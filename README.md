@@ -26,12 +26,13 @@ its validation rules and its tests.
 ## What a Full Implementation Covers
 
 A complete language implementation should cover the same primitive surface as the Java,
-Rust, Python, Ruby, Go and JavaScript/TypeScript reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
+Rust, Python, Ruby, Go, JavaScript/TypeScript and C# reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
 [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust), the
 [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python), the
 [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby),
-[Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go) and the
-[JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS):
+[Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go), the
+[JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS) and the
+[C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp):
 
 - **Bit I/O and streaming** - bit-oriented input/output streams, byte-array and channel
   backends, metrics, buffering markers, seekable chunks and framed helpers.
@@ -110,7 +111,7 @@ definition of done for new primitives.
 - [Languages](LANGUAGES.md) lists language implementations and links to their
   repositories.
 - [Primitive Catalogue](IMPLEMENTATIONS.md) is the master primitive checklist with links to
-  and status of the Java, Rust, Python, Ruby, Go and JavaScript/TypeScript reference implementations.
+  and status of the Java, Rust, Python, Ruby, Go, JavaScript/TypeScript and C# reference implementations.
 - [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) is the JVM reference
   implementation and includes runnable examples, public fixtures, Javadoc and a generated
   documentation site.
@@ -132,6 +133,10 @@ definition of done for new primitives.
   TypeScript parity implementation (MIT), compiling to ES5 UMD for older browsers and ESM/CommonJS for
   Node 18+, Bun and Deno, with runnable examples, public fixtures, fixture-backed tests, GitHub Packages
   `@DataCompressionPrimitives/dcp-js`, GitHub Release tarballs and [DCP-JS documentation and TypeDoc API](https://datacompressionprimitives.github.io/DCP-JS/).
+- [C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp) is the C# parity implementation
+  (MIT, C# 7.3), multi-targeting `netstandard2.0` and `net8.0` for .NET Framework 4.6.1+, .NET Core/.NET 5+,
+  Mono, Unity, Xamarin and modern .NET, with runnable examples, tests, GitHub Packages `Dcp`, GitHub Release
+  packages and [DCP-CSharp documentation and DocFX API](https://datacompressionprimitives.github.io/DCP-CSharp/).
 - The organization website is [Data Compression Primitives website](https://datacompressionprimitives.github.io/).
 
 ## Adding an Implementation

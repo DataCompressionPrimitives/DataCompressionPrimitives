@@ -24,6 +24,7 @@ permalink: /
     <a class="button secondary" href="https://rubygems.org/gems/dcp-ruby">Read the Ruby docs</a>
     <a class="button secondary" href="https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp">Read the Go docs</a>
     <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-JS/">Read the JavaScript/TypeScript docs</a>
+    <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-CSharp/">Read the C# docs</a>
   </div>
 </section>
 
@@ -110,7 +111,7 @@ permalink: /
 
 <section class="section">
   <div class="eyebrow">Reference implementations</div>
-  <h2>Try Java, Rust, Python, Ruby, Go or JavaScript/TypeScript today</h2>
+  <h2>Try Java, Rust, Python, Ruby, Go, JavaScript/TypeScript or C# today</h2>
   <div class="quickstart">
     <h3>Java</h3>
     <p>The Java reference implementation ships the library, tools and examples with Javadoc and runnable showcases. Add it to a project and start composing:</p>
@@ -175,6 +176,18 @@ dcp-rust = "0.2"</code></pre>
       <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-JS">Explore the JavaScript/TypeScript implementation</a>
       <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-JS/">Read the JavaScript/TypeScript docs</a>
       <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-JS/install.html">Install dcp-js</a>
+    </p>
+  </div>
+  <div class="quickstart">
+    <h3>C#</h3>
+    <p>The C# implementation (MIT, C# 7.3) targets .NET Standard 2.0 and .NET 8 for .NET Framework 4.6.1+, .NET Core/.NET 5+, Mono, Unity, Xamarin and modern .NET. It mirrors the same primitive surface with XML documentation, tests, examples and DocFX API docs. Install it from GitHub Packages (configure a NuGet source with a token that has <code>read:packages</code>; see the <a href="https://github.com/DataCompressionPrimitives/DCP-CSharp#use-from-another-project">install guide</a>):</p>
+    <pre><code>dotnet add package Dcp</code></pre>
+    <p style="margin-top:1rem">Use namespaces such as <code>Dcp.Codecs</code>, <code>Dcp.Primitives</code>, <code>Dcp.IO</code> and <code>Dcp.Entropy</code>. The package also ships GitHub Release packages and symbols.</p>
+    <p style="margin-top:1rem">
+      <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-CSharp">Explore the C# implementation</a>
+      <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-CSharp/">Read the C# docs</a>
+      <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-CSharp/api/index.html">Read the C# API docs</a>
+      <a class="button secondary" href="https://github.com/DataCompressionPrimitives/DCP-CSharp#use-from-another-project">Install Dcp</a>
     </p>
   </div>
 </section>
