@@ -48,9 +48,9 @@ a:hover { color: var(--accent-strong); }
 .header-inner { display: flex; align-items: center; gap: 1.25rem; min-height: 64px; }
 .brand { display: flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--text); font-weight: 700; }
 .brand-mark {
-  display: inline-grid; place-items: center;
+  display: block; flex: 0 0 auto;
   width: 2.25rem; height: 2.25rem; border-radius: 9px;
-  background: var(--accent); color: #fff; font-size: .8rem; letter-spacing: .04em;
+  object-fit: cover; background: transparent;
 }
 .brand-text { white-space: nowrap; }
 .site-nav { display: flex; gap: 1.1rem; margin-left: auto; }
@@ -110,7 +110,17 @@ a:hover { color: var(--accent-strong); }
 .chip { padding: .4rem .7rem; border-radius: 999px; background: var(--panel-soft); border: 1px solid var(--border); color: var(--text); text-decoration: none; font-size: .88rem; font-weight: 600; }
 .chip:hover { border-color: var(--accent); color: var(--accent); }
 .quickstart { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 1.4rem; }
-.quickstart pre { margin: .8rem 0 0; }
+.quickstart pre {
+  margin: .8rem 0 0; background: var(--code-bg); background-color: #101820; color: #f8fbff;
+  padding: .9rem 1rem; border-radius: 10px; overflow-x: auto; border: 1px solid var(--border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9rem;
+}
+.quickstart code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: var(--panel-soft); color: var(--text); padding: .12em .35em; border-radius: 5px; }
+.quickstart pre code { background: transparent; background-color: transparent; padding: 0; color: #f8fbff; font-size: .9rem; }
+@media (prefers-color-scheme: dark) {
+  .quickstart pre { background-color: #060a0e; color: #f8fbff; border-color: #334155; }
+  .quickstart pre code { color: #f8fbff; }
+}
 .prose { max-width: 1120px; padding-top: 2.4rem; padding-bottom: 3.5rem; }
 .prose h1 { font-size: clamp(1.9rem, 3.3vw, 2.7rem); letter-spacing: -.025em; line-height: 1.12; margin: .2rem 0 1rem; }
 .prose h2 { margin-top: 2.2rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 1.55rem; letter-spacing: -.015em; }

@@ -23,6 +23,7 @@ permalink: /
     <a class="button secondary" href="https://pypi.org/project/dcp-python/">Read the Python docs</a>
     <a class="button secondary" href="https://rubygems.org/gems/dcp-ruby">Read the Ruby docs</a>
     <a class="button secondary" href="https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp">Read the Go docs</a>
+    <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-JS/">Read the JavaScript/TypeScript docs</a>
   </div>
 </section>
 
@@ -30,7 +31,7 @@ permalink: /
   <div class="stat"><strong>184</strong><span>catalogued primitives &amp; features</span></div>
   <div class="stat"><strong>12</strong><span>domain areas from bits to 3D, video &amp; radio</span></div>
   <div class="stat"><strong>20+</strong><span>runnable examples in each reference implementation</span></div>
-  <div class="stat"><strong>5 → N</strong><span>reference implementations; your language next</span></div>
+  <div class="stat"><strong>6 → N</strong><span>reference implementations; your language next</span></div>
 </section>
 
 <section class="section">
@@ -109,7 +110,7 @@ permalink: /
 
 <section class="section">
   <div class="eyebrow">Reference implementations</div>
-  <h2>Try Java, Rust, Python, Ruby or Go today</h2>
+  <h2>Try Java, Rust, Python, Ruby, Go or JavaScript/TypeScript today</h2>
   <div class="quickstart">
     <h3>Java</h3>
     <p>The Java reference implementation ships the library, tools and examples with Javadoc and runnable showcases. Add it to a project and start composing:</p>
@@ -117,6 +118,7 @@ permalink: /
     <p style="margin-top:1rem">
       <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-Java">Explore the Java implementation</a>
       <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-Java/">Read the Java docs</a>
+      <a class="button secondary" href="https://github.com/DataCompressionPrimitives/DCP-Java#use-from-another-project">Install dcp-java</a>
     </p>
   </div>
   <div class="quickstart">
@@ -159,8 +161,20 @@ dcp-rust = "0.2"</code></pre>
     <pre><code>go get github.com/DataCompressionPrimitives/dcp-go/dcp</code></pre>
     <p style="margin-top:1rem">Import the library package as <code>dcp</code> and domain packages such as <code>dcp/codec</code>; see <code>pkg.go.dev</code> for full API docs.</p>
     <p style="margin-top:1rem">
-      <a class="button" href="https://github.com/DataCompressionPrimitives/dcp-go">Explore the Go implementation</a>
+      <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-Go">Explore the Go implementation</a>
       <a class="button secondary" href="https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp">Read the Go docs</a>
+      <a class="button secondary" href="https://github.com/DataCompressionPrimitives/DCP-Go#installation">Install dcp-go</a>
+    </p>
+  </div>
+  <div class="quickstart">
+    <h3>JavaScript/TypeScript</h3>
+    <p>The JavaScript/TypeScript implementation (MIT) mirrors the same primitive surface, wire formats and fixture-backed examples across ES5 browsers, Node 18+, Bun and Deno. Install it from GitHub Packages (configure the registry token in <code>.npmrc</code> as shown in the <a href="https://datacompressionprimitives.github.io/DCP-JS/install.html">install guide</a>):</p>
+    <pre><code>npm install @DataCompressionPrimitives/dcp-js</code></pre>
+    <p style="margin-top:1rem">Import ESM or CommonJS from <code>@DataCompressionPrimitives/dcp-js</code>, for example <code>import { HuffmanCodec } from "@DataCompressionPrimitives/dcp-js"</code>. Older browsers can load the ES5 UMD bundle at <code>https://datacompressionprimitives.github.io/DCP-JS/umd/dcp.js</code>.</p>
+    <p style="margin-top:1rem">
+      <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-JS">Explore the JavaScript/TypeScript implementation</a>
+      <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-JS/">Read the JavaScript/TypeScript docs</a>
+      <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-JS/install.html">Install dcp-js</a>
     </p>
   </div>
 </section>

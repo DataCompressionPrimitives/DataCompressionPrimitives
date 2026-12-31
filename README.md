@@ -26,11 +26,12 @@ its validation rules and its tests.
 ## What a Full Implementation Covers
 
 A complete language implementation should cover the same primitive surface as the Java,
-Rust, Python, Ruby and Go reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
+Rust, Python, Ruby, Go and JavaScript/TypeScript reference implementations: the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java), the
 [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust), the
 [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python), the
-[Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) and the
-[Go Implementation](https://github.com/DataCompressionPrimitives/dcp-go):
+[Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby),
+[Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go) and the
+[JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS):
 
 - **Bit I/O and streaming** - bit-oriented input/output streams, byte-array and channel
   backends, metrics, buffering markers, seekable chunks and framed helpers.
@@ -109,7 +110,7 @@ definition of done for new primitives.
 - [Languages](LANGUAGES.md) lists language implementations and links to their
   repositories.
 - [Primitive Catalogue](IMPLEMENTATIONS.md) is the master primitive checklist with links to
-  and status of the Java, Rust, Python, Ruby and Go reference implementations.
+  and status of the Java, Rust, Python, Ruby, Go and JavaScript/TypeScript reference implementations.
 - [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) is the JVM reference
   implementation and includes runnable examples, public fixtures, Javadoc and a generated
   documentation site.
@@ -124,23 +125,75 @@ definition of done for new primitives.
 - [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) is the Ruby parity
   implementation (Ruby 3.1+, MIT), published as the [`dcp-ruby` gem](https://rubygems.org/gems/dcp-ruby)
   with require path `dcp` and module `DCP`, runnable examples and fixture-backed tests.
-- [Go Implementation](https://github.com/DataCompressionPrimitives/dcp-go) is the Go parity implementation
+- [Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go) is the Go parity implementation
   (Go 1.22+, MIT), module `github.com/DataCompressionPrimitives/dcp-go` with library package `dcp` in
   `dcp/`, runnable examples, fixture-backed tests and [pkg.go.dev documentation](https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp).
+- [JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS) is the
+  TypeScript parity implementation (MIT), compiling to ES5 UMD for older browsers and ESM/CommonJS for
+  Node 18+, Bun and Deno, with runnable examples, public fixtures, fixture-backed tests, GitHub Packages
+  `@DataCompressionPrimitives/dcp-js`, GitHub Release tarballs and [DCP-JS documentation and TypeDoc API](https://datacompressionprimitives.github.io/DCP-JS/).
 - The organization website is [Data Compression Primitives website](https://datacompressionprimitives.github.io/).
 
 ## Adding an Implementation
 
-1. Fork this repository (or open a pull request adding a language entry) and create a
-   language-specific repository.
-2. Follow the architecture, streaming contract, hint rules and testing process in
-   [Engineering Guide](DEVELOP.md).
-3. Start with bit I/O, integer primitives and core codecs; then add transforms,
-   containers, lossy/graphics/domain primitives and examples in dependency order.
-4. Link each implemented row in `IMPLEMENTATIONS.md` and add your repository to
-   `LANGUAGES.md`.
-5. Include runnable examples, tests, known-answer vectors where standards exist, and a
-   clean build/test/docs gate in CI.
+Use this checklist when adding a new language or runtime implementation. The
+same expectations apply to ports, major releases and documentation updates.
+
+1. **Create the repository and define compatibility.** Fork this repository (or
+   open a pull request adding a language entry) and create a language-specific
+   repository. Write down the supported language/runtime versions, browser or
+   platform targets, package/distribution names (scoped and unscoped if they
+   differ), and any runtime constraints (for example legacy browser support or
+   numeric range limits).
+2. **Follow the engineering contract.** Follow the architecture, streaming
+   contract, hint rules and testing process in [Engineering Guide](DEVELOP.md).
+   Implement in dependency order: bit I/O, integer primitives, core codecs,
+   transforms, containers, domain packages and examples. Keep build, test and
+   release tooling in the same language as the project where practical; if a
+   script is compiled, update every workflow and command to use the compiled
+   path.
+3. **Build a real CI matrix.** Run format/lint, clean tests, coverage, build and
+   documentation checks on every supported runtime/toolchain version (for
+   example all active LTS releases plus current, and alternate runtimes or
+   browsers where applicable). Keep coverage gates meaningful and ratchet them
+   up after each phase.
+4. **Add examples, fixtures and conformance tests.** Include runnable examples,
+   public dataset fixtures with attribution, fixture-backed example tests and
+   known-answer wire vectors. Include malformed/truncated input, validation,
+   boundary and empty-input cases. Cross-check representative wire bytes against
+   the other implementations.
+5. **Package and publish properly.** Configure the language's package registry
+   (for example GitHub Packages) and release assets. Document how to configure
+   registry authentication, install from the registry, install from a release
+   tarball, build and pack locally, and publish locally. Publish from CI with a
+   tag-driven, idempotent release workflow (skip already-published versions);
+   attach checksums and any browser/standalone bundles. Do not advertise CDN or
+   package URLs that only serve a different registry.
+6. **Document the project surface.** Maintain README, DEVELOP, CHANGELOG, API
+   documentation (Javadoc/rustdoc/TypeDoc/etc.), installation guide, examples
+   page and generated documentation site. Update the organization site:
+   `LANGUAGES.md`, `README.md` Status and Implementations, `IMPLEMENTATIONS.md`
+   rows for every primitive, footer links, quickstart cards and docs navigation.
+   Keep shared catalogue/backlog prose language-neutral instead of assuming one
+   reference implementation.
+7. **Use a predictable release flow.** Work on `develop`, wait for the full CI
+   matrix to pass, update version strings and changelog, squash the release
+   commit with the version in its message, force-push `develop`, update `main`,
+   then create and push the release tag. Ensure the release workflow rebuilds
+   compiled tooling, publishes packages, creates release assets and validates
+   them. Configure protected environments (such as `github-pages`) to allow the
+   intended branches and release tags, and keep workflow triggers consistent
+   with those rules.
+8. **Review the rendered docs.** Build the documentation site locally, verify
+   quickstart snippets and language cards are consistent, check code-block
+   contrast in both light and dark themes, confirm installation CTAs for every
+   implementation, and search for stale version strings or encoding artifacts
+   before publishing.
+9. **Update the catalogue links.** Link each implemented row in
+   `IMPLEMENTATIONS.md` (including examples), add your repository to
+   `LANGUAGES.md` and the organization README, and update implementation status
+   and backlog notes. Contributions that extend partial items or fill planned
+   items are especially welcome.
 
 Contributions that extend partial items or fill planned items are especially welcome. If
 you find a missing primitive that a complete implementation needs, add a row to

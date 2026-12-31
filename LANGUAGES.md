@@ -10,14 +10,16 @@ permalink: /languages.html
 
 ## Language Implementations
 
-- [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) ? JVM reference implementation (Apache-2.0).
+- [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java) - JVM reference implementation (Apache-2.0).
 
-- [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust) ? Rust reference implementation (MIT), published as the [`dcp-rust` crate](https://crates.io/crates/dcp-rust) with library/import name `dcp`; see the [Rust API documentation](https://docs.rs/dcp-rust).
+- [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust) - Rust reference implementation (MIT), published as the [`dcp-rust` crate](https://crates.io/crates/dcp-rust) with library/import name `dcp`; see the [Rust API documentation](https://docs.rs/dcp-rust).
 
-- [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) ? Python reference implementation (MIT), published as the [`dcp-python` package](https://pypi.org/project/dcp-python/) with import package `dcp`; see the [Python package documentation](https://pypi.org/project/dcp-python/).
+- [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python) - Python reference implementation (MIT), published as the [`dcp-python` package](https://pypi.org/project/dcp-python/) with import package `dcp`; see the [Python package documentation](https://pypi.org/project/dcp-python/).
 
-- [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) ? Ruby reference implementation (MIT, Ruby 3.1+), published as the [`dcp-ruby` gem](https://rubygems.org/gems/dcp-ruby) with require path `dcp` and module `DCP`; see the [Ruby gem documentation](https://rubygems.org/gems/dcp-ruby).
+- [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) - Ruby reference implementation (MIT, Ruby 3.1+), published as the [`dcp-ruby` gem](https://rubygems.org/gems/dcp-ruby) with require path `dcp` and module `DCP`; see the [Ruby gem documentation](https://rubygems.org/gems/dcp-ruby).
 
-- [Go Implementation](https://github.com/DataCompressionPrimitives/dcp-go) ? Go reference implementation (MIT, Go 1.22+), module `github.com/DataCompressionPrimitives/dcp-go` with library package `dcp` in `dcp/`; see the [Go package documentation](https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp).
+- [Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go) - Go reference implementation (MIT, Go 1.22+), module `github.com/DataCompressionPrimitives/dcp-go` with library package `dcp` in `dcp/`; see the [Go package documentation](https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp).
+
+- [JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS) - JavaScript/TypeScript implementation (MIT), compiling to ES5 UMD for older browsers and ESM/CommonJS for Node 18+, Bun, Deno and modern browsers; published on GitHub Packages as `@DataCompressionPrimitives/dcp-js` and as GitHub Release tarballs, with [documentation and TypeDoc API](https://datacompressionprimitives.github.io/DCP-JS/).
 
 As more implementations are added, they will be listed here. Please fork this repository and create a pull request to add your implementation.

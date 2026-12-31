@@ -22,8 +22,9 @@ a whole standard or a whole library to make a useful contribution.
   the [Java Implementation](https://github.com/DataCompressionPrimitives/DCP-Java),
   [Rust Implementation](https://github.com/DataCompressionPrimitives/DCP-Rust),
   [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python),
-  [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby) and
-  [Go Implementation](https://github.com/DataCompressionPrimitives/dcp-go)).
+  [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby),
+  [Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go) and
+  [JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS)).
 - **Improve the docs**: clarify a wire format, add a worked example, or document an edge
   case discovered while prototyping.
 
@@ -54,8 +55,22 @@ a whole standard or a whole library to make a useful contribution.
 - [ ] Focused tests: roundtrip, boundaries, malformed input, tight numeric assertions,
       known-answer vectors where standards exist, hint/prefix behavior and an example when the
       primitive is cross-cutting.
-- [ ] The repository's full gate passes (format/lint, clean test, build, docs).
+- [ ] The repository's full gate passes (format/lint, clean test, coverage, build, docs)
+      across the supported runtime/toolchain matrix, including alternate runtimes or browsers.
+- [ ] Examples and public fixtures are runnable and fixture-backed tests run in the normal gate.
+- [ ] Package registry configuration/authentication, scoped/unscoped names, release tarballs,
+      local build/pack/publish and consumer install are documented and smoke-tested.
+- [ ] Tag-driven release workflow is idempotent, rebuilds any compiled scripts/tools, publishes
+      packages and assets with checksums, and runs on the intended release refs.
+- [ ] Documentation site/API reference, examples page, installation guide, quickstart snippets
+      and light/dark code-block contrast are verified; no stale version strings or encoding
+      artifacts remain.
+- [ ] Shared docs are language-neutral: implementation list, status section, quickstart cards,
+      footer links, quickstart CTAs and `IMPLEMENTATIONS.md` rows are updated.
 - [ ] `IMPLEMENTATIONS.md` (and `LANGUAGES.md` if this is a new implementation) updated.
+      Examples and example rows are linked too.
+- [ ] Branch/release flow is followed (`develop` -> validated release commit -> `main` ->
+      version tag), and protected environment rules allow the intended branches/tags.
 
 ## Pull Request Flow
 
