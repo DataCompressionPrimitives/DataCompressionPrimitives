@@ -24,4 +24,6 @@ permalink: /languages.html
 
 - [C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp) - C# implementation (MIT, C# 7.3), multi-targeting `netstandard2.0` and `net8.0` for .NET Framework 4.6.1+, .NET Core/.NET 5+, Mono, Unity, Xamarin and modern .NET; published on GitHub Packages as `Dcp` and as GitHub Release packages, with [documentation and DocFX API](https://datacompressionprimitives.github.io/DCP-CSharp/).
 
+- [C Implementation](https://github.com/DataCompressionPrimitives/DCP-C) - C89 implementation (MIT), portable static library `libdcp.a` / `DCP.LIB` for Linux, macOS, Windows and DOS; strict C89 CI, fixtures, fuzzing, examples, Zig/Swift/CUDA/HIP consumer checks and [documentation](https://datacompressionprimitives.github.io/DCP-C/).
+
 As more implementations are added, they will be listed here. Please fork this repository and create a pull request to add your implementation.

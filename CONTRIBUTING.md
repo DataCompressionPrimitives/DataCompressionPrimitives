@@ -24,8 +24,9 @@ a whole standard or a whole library to make a useful contribution.
   [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python),
   [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby),
   [Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go) and
-  [JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS) and
-  [C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp)).
+  [JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS),
+  [C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp) and
+  [C Implementation](https://github.com/DataCompressionPrimitives/DCP-C)).
 - **Improve the docs**: clarify a wire format, add a worked example, or document an edge
   case discovered while prototyping.
 

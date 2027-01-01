@@ -25,6 +25,7 @@ permalink: /
     <a class="button secondary" href="https://pkg.go.dev/github.com/DataCompressionPrimitives/dcp-go/dcp">Read the Go docs</a>
     <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-JS/">Read the JavaScript/TypeScript docs</a>
     <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-CSharp/">Read the C# docs</a>
+    <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-C/">Read the C docs</a>
   </div>
 </section>
 
@@ -32,7 +33,7 @@ permalink: /
   <div class="stat"><strong>184</strong><span>catalogued primitives &amp; features</span></div>
   <div class="stat"><strong>12</strong><span>domain areas from bits to 3D, video &amp; radio</span></div>
   <div class="stat"><strong>20+</strong><span>runnable examples in each reference implementation</span></div>
-  <div class="stat"><strong>6 → N</strong><span>reference implementations; your language next</span></div>
+  <div class="stat"><strong>8 + N</strong><span>reference implementations; your language next</span></div>
 </section>
 
 <section class="section">
@@ -111,7 +112,7 @@ permalink: /
 
 <section class="section">
   <div class="eyebrow">Reference implementations</div>
-  <h2>Try Java, Rust, Python, Ruby, Go, JavaScript/TypeScript or C# today</h2>
+  <h2>Try Java, Rust, Python, Ruby, Go, JavaScript/TypeScript, C# or C today</h2>
   <div class="quickstart">
     <h3>Java</h3>
     <p>The Java reference implementation ships the library, tools and examples with Javadoc and runnable showcases. Add it to a project and start composing:</p>
@@ -188,6 +189,18 @@ dcp-rust = "0.2"</code></pre>
       <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-CSharp/">Read the C# docs</a>
       <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-CSharp/api/index.html">Read the C# API docs</a>
       <a class="button secondary" href="https://github.com/DataCompressionPrimitives/DCP-CSharp#use-from-another-project">Install Dcp</a>
+    </p>
+  </div>
+  <div class="quickstart">
+    <h3>C</h3>
+    <p>The C implementation (MIT, ISO C89) is a portable static library for Linux, macOS, Windows and DOS with strict C89 checks, fixtures, fuzzing, examples and generated API documentation. Configure and install it with:</p>
+    <pre><code>cmake -S DCP-C -B build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/your/prefix
+cmake --build build --target install</code></pre>
+    <p style="margin-top:1rem">Include <code>dcp/dcp.h</code> and link <code>libdcp.a</code> on Unix or <code>DCP.LIB</code> on Windows/DOS. Prebuilt archives cover Linux, macOS, Windows and DOS; a plain <code>make</code> build is also available.</p>
+    <p style="margin-top:1rem">
+      <a class="button" href="https://github.com/DataCompressionPrimitives/DCP-C">Explore the C implementation</a>
+      <a class="button secondary" href="https://datacompressionprimitives.github.io/DCP-C/">Read the C docs</a>
+      <a class="button secondary" href="https://github.com/DataCompressionPrimitives/DCP-C#consuming-the-library">Install DCP-C</a>
     </p>
   </div>
 </section>

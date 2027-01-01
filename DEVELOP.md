@@ -14,8 +14,9 @@ process expected of any DCP implementation, using the [Java Implementation](http
 [Python Implementation](https://github.com/DataCompressionPrimitives/DCP-Python),
 [Ruby Implementation](https://github.com/DataCompressionPrimitives/DCP-Ruby),
 [Go Implementation](https://github.com/DataCompressionPrimitives/DCP-Go),
-[JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS) and
-[C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp) as proofs of the model.
+[JavaScript/TypeScript Implementation](https://github.com/DataCompressionPrimitives/DCP-JS),
+[C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp) and
+[C Implementation](https://github.com/DataCompressionPrimitives/DCP-C) as proofs of the model.
 The primitive checklist lives in [Primitive Catalogue](IMPLEMENTATIONS.md).
 
 ## 1. Scope and Principles
@@ -315,7 +316,7 @@ Keep the main library free of example/test dependencies. Keep examples compiled 
 in the normal test/build gate. Document any platform/toolchain requirements (for example, the Java
 Implementation targets Java 8 bytecode with newer JDKs for build tooling; the Rust
 Implementation declares a Rust 1.70 MSRV; the Python Implementation supports Python 3.10+; the
-Ruby Implementation supports Ruby 3.1+; the Go Implementation supports Go 1.22+; the JavaScript/TypeScript Implementation targets ES5 browsers and Node 18+, Bun and Deno; the C# Implementation targets .NET Standard 2.0 and .NET 8 with C# 7.3 source compatibility).
+Ruby Implementation supports Ruby 3.1+; the Go Implementation supports Go 1.22+; the JavaScript/TypeScript Implementation targets ES5 browsers and Node 18+, Bun and Deno; the C# Implementation targets .NET Standard 2.0 and .NET 8 with C# 7.3 source compatibility; the C Implementation targets ISO C89 with Linux, macOS, Windows and 16-bit DOS builds).
 
 ## 11. Iterative Process and Definition of Done
 
@@ -392,3 +393,5 @@ When adding or completing a primitive in one language, check the others:
 - [DCP-JS documentation](https://datacompressionprimitives.github.io/DCP-JS/)
 - [C# Implementation](https://github.com/DataCompressionPrimitives/DCP-CSharp)
 - [DCP-CSharp documentation](https://datacompressionprimitives.github.io/DCP-CSharp/)
+- [C Implementation](https://github.com/DataCompressionPrimitives/DCP-C)
+- [DCP-C documentation](https://datacompressionprimitives.github.io/DCP-C/)
